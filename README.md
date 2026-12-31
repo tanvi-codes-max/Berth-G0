@@ -1,6 +1,14 @@
 # BERTH GO
 
+
+
+
 BERTH GO is a railway booking app with a React/Vite client and a FastAPI service backed by SQLite. It uses fictional routes, stations, train numbers, and schedules.
+
+
+#link and api
+-[Open BERTH GO](https://berthgot.vercel.app/)
+- [Explore the API](https://berthgo-api.onrender.com/docs)
 
 ## Run locally
 
